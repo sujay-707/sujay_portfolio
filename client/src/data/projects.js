@@ -2,10 +2,10 @@
 const projects = [
   {
     id: 1,
-    title: "CineLockz",
+    title: "Movie Booking Platform",
     category: "Full Stack Development",
     description:
-      "A full-stack cinema booking platform featuring movie listings, theatre management, show scheduling, interactive seat selection, JWT authentication, seat locking, booking validation, demo payments, QR ticket generation and backend ticket verification.",
+      "A full-stack movie booking platform featuring movie listings, theatre management, show scheduling, interactive seat selection, JWT authentication, seat locking, booking validation, demo payments, QR ticket generation and backend ticket verification.",
     technologies: [
       "React.js",
       "Node.js",
@@ -40,19 +40,18 @@ const projects = [
   },
   {
     id: 3,
-    title: "Spotify Web Music Player",
+    title: "JaysTunes",
     category: "Frontend Development",
     description:
-      "A responsive music player interface inspired by modern streaming platforms, featuring a clean layout built with CSS Grid and Flexbox.",
+      "A responsive web-based music player featuring an interactive listening experience with music playback controls and a modern streaming-inspired interface.",
     technologies: [
       "HTML5",
       "CSS3",
-      "Font Awesome",
-      "Google Fonts",
+      "JavaScript",
     ],
-    image: "/projects/spotify.png",
-    live: "https://spotify-jay-player.netlify.app",
-    github: "https://github.com/sujay-707/Spotify-Basic",
+    image: "/projects/jaystunes.png",
+    live: "https://jays-tunes.netlify.app",
+    github: "https://github.com/sujay-707/JaysTunes",
     featured: false,
   },
 ];
